@@ -9,6 +9,16 @@
 * **[Multi-Container Scaling](Multi-Container-Scaling)**
 * **[Adding Proxies](Adding-Proxies)**
 
+#### 🅱️ Bittensor
+* **[Quick Start](Bittensor-Quick-Start)**
+* **[Head Tier](Bittensor-Head-Tier)**
+* **[Glossary](Bittensor-Glossary)**
+* **[Operations (Subnet 25)](Bittensor-Operations)**
+* **[Hotkey Delegation](Bittensor-Hotkey-Delegation)**
+* **[Claim Daemons](Bittensor-Claim-Daemons)**
+* **[Fleet](Bittensor-Fleet)**
+* **[Multi-Operator](Multi-Operator)**
+
 #### ⚙️ Configuration and Ops
 * **[Configuration Reference](Configuration)**
 * **[urnet-tools (Go)](urnet-tools-go)**
@@ -16,6 +26,8 @@
 * **[Proxy URL Sources](Proxy-URL-Sources)**
 * **[High-Volume Tuning](High-Volume-Performance-Tuning)**
 * **[Node Identity](Node-Identity)**
+* **[Dual-Stack](Dual-Stack)**
+* **[H3 Auto](H3-Auto)**
 * **[Hub Setup](Hub-Setup)**
 * **[Hub Dashboard](Hub-Dashboard)**
 * **[Traffic Amplification](Traffic-Amplification)**
@@ -24,5 +36,5 @@
 * **[Troubleshooting](Troubleshooting)**
 * **[Monitoring](Monitoring)**
 * **[HotSwap](HotSwap)**
-* **[Bittensor Operations](Bittensor-Operations)**
+* **[Installer Matrix CI](Installer-Matrix-CI)**
 * **[Project Structure](Project-Structure)**
