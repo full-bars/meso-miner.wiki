@@ -36,5 +36,6 @@
 * **[Troubleshooting](Troubleshooting)**
 * **[Monitoring](Monitoring)**
 * **[HotSwap](HotSwap)**
+* **[Hot-Restart](Hot-Restart)**
 * **[Installer Matrix CI](Installer-Matrix-CI)**
 * **[Project Structure](Project-Structure)**
