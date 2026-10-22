@@ -1,9 +1,7 @@
 # 📊 Bandwidth Hub Dashboard
 
 > [!WARNING]
-> **Deprecated (v31.3+):** The hub dashboard has been removed from the codebase. This document is retained for historical reference only. For fleet-wide visibility, use Prometheus metrics (`urnet-tools metrics on`) with the [Monitoring bundle](Monitoring.md), or Grafana for custom dashboards.
-
-![Hub Dashboard Preview](hub-dashboard-preview.png)
+> **Deprecated (v31.3+):** The hub dashboard has been removed from the codebase. This document is retained for historical reference only. For fleet-wide visibility, use Prometheus metrics (`urnet-tools metrics on`) with the [Monitoring bundle](/full-bars/meso-miner/wiki/Monitoring), or Grafana for custom dashboards.
 
 A live fleet monitoring dashboard that aggregates bandwidth reports from all provider nodes. The hub runs as a standalone binary, accepts periodic POSTs to `/api/report`, and renders an HTML dashboard at the root path.
 
@@ -122,7 +120,7 @@ docker build -f hub/Dockerfile -t urnetwork-hub .
 docker run -d --name urnetwork-hub -p 8080:8080 -v hubdata:/data urnetwork-hub
 ```
 
-See [Hub-Setup.md](Hub-Setup.md#running-the-hub-in-docker-windows--mac--any-host) for the full walkthrough, including enabling TLS in-container.
+See [Hub-Setup.md](/full-bars/meso-miner/wiki/Hub-Setup#running-the-hub-in-docker-windows--mac--any-host) for the full walkthrough, including enabling TLS in-container.
 
 ### Option C: Build & Run Manually
 

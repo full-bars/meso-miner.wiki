@@ -22,7 +22,7 @@ Technical documentation for **meso-miner**, the hub-stripped community miner for
 ### Diagnostics and Reference
 * [Troubleshooting](Troubleshooting)
 * [Monitoring](Monitoring) — Prometheus metrics and the Grafana bundle
-* [Log Message Reference](Log-Message-Reference)
+* [Log Message Reference](/full-bars/meso-miner/blob/main/LOG_REFERENCE.md)
 * [Project Structure](Project-Structure)
 * [Traffic Amplification](Traffic-Amplification)
 
