@@ -28,8 +28,6 @@
 * **[Node Identity](Node-Identity)**
 * **[Dual-Stack](Dual-Stack)**
 * **[H3 Auto](H3-Auto)**
-* **[Hub Setup](Hub-Setup)**
-* **[Hub Dashboard](Hub-Dashboard)**
 * **[Traffic Amplification](Traffic-Amplification)**
 
 #### 🔍 Diagnostics and Reference

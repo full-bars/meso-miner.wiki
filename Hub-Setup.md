@@ -1,10 +1,10 @@
 # Hub Setup Guide
 
 > [!WARNING]
-> **Deprecated (v31.3+):** The hub dashboard has been removed from the codebase. This document is retained for historical reference only. For fleet-wide visibility, use Prometheus metrics (`urnet-tools metrics on`) with the [Monitoring bundle](/full-bars/meso-miner/wiki/Monitoring), or Grafana for custom dashboards.
+> **Removed:** The hub report code left meso-miner in `v2026.10.22-1078651310-meso` (commit `9e84f2ed`). This document is retained for historical reference only. For fleet-wide visibility, use Prometheus metrics (`urnet-tools metrics on`) with the [Monitoring bundle](/full-bars/meso-miner/wiki/Monitoring), or Grafana for custom dashboards.
 
 > [!CAUTION]
-> **All instructions below are historical and non-actionable.** The `hub/` package and all `hub` subcommands (`hub install`, `hub init`, `hub link`, `hub set`, `hub off`, etc.) have been removed from the codebase as of v31.3+. The content below is retained solely as a historical reference for operators who previously ran the hub. Do not attempt to follow these steps on a current build.
+> **All instructions below are historical and non-actionable.** The `hub/` package and all `hub` subcommands (`hub install`, `hub init`, `hub link`, `hub set`, `hub off`, etc.) are not in the current tree, and no `hub` subcommand exists at the head of `main`. The content below is retained solely as a historical reference for operators who previously ran the hub. Do not attempt to follow these steps on a current build.
 
 The Hub is a standalone dashboard binary that aggregated bandwidth and health reports from every provider node in your fleet into one live view.
 
