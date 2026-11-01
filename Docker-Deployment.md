@@ -297,13 +297,10 @@ docker run -d \
   -e URNETWORK_RAMLOGS=1 \
   -e URNETWORK_NODE_NAME=urfix \
   -e BUILD=jwt \
-  -e ENABLE_VNSTAT=true \
   -e HOST_HOSTNAME=$(hostname) \
   -e PROXY_URL='https://example.com/your-proxy-list.txt' \
   -v urfix_config:/root/.urnetwork \
-  -v urfix_vnstat:/var/lib/vnstat \
   -v /path/to/proxy.txt:/app/proxy.txt \
-  -p 9001:8080 \
   ghcr.io/full-bars/meso-miner:latest YOUR_AUTH_CODE
 ```
 
@@ -339,7 +336,6 @@ docker run -d \
   -e BUILD=jwt \
   -e URNETWORK_HOT_RESTART=0 \
   -v urfix_config:/root/.urnetwork \
-  -v urfix_vnstat:/var/lib/vnstat \
   -v /path/to/proxy.txt:/app/proxy.txt \
   ghcr.io/full-bars/meso-miner:latest YOUR_AUTH_CODE
 ```
@@ -400,13 +396,10 @@ docker run -d \
   -e BUILD=jwt \
   -e URNETWORK_PROFILE=auto \
   -e URNETWORK_NODE_NAME=urfix \
-  -e ENABLE_VNSTAT=true \
   -e HOST_HOSTNAME=$(hostname) \
   -e PROXY_URL='https://example.com/your-proxy-list.txt' \
   -v urfix_config:/root/.urnetwork \
-  -v urfix_vnstat:/var/lib/vnstat \
   -v /path/to/proxy.txt:/app/proxy.txt \
-  -p 9001:8080 \
   ghcr.io/full-bars/meso-miner:latest YOUR_AUTH_CODE
 ```
 
