@@ -33,6 +33,7 @@
 * **[Dual-Stack](Dual-Stack)**
 * **[H3 Auto](H3-Auto)**
 * **[Traffic Amplification](Traffic-Amplification)**
+* **[Extender](Extender)**
 
 #### 🔍 Diagnostics and Reference
 * **[Troubleshooting](Troubleshooting)**
@@ -43,3 +44,7 @@
 * **[Hot-Restart](Hot-Restart)**
 * **[Installer Matrix CI](Installer-Matrix-CI)**
 * **[Project Structure](Project-Structure)**
+* **[Log Message Reference](Log-Message-Reference)**
+* **[Hub Dashboard](Hub-Dashboard)**
+* **[Hub Setup](Hub-Setup)**
+* **[urnet-tools (legacy page)](urnet-tools-Go)**
